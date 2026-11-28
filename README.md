@@ -1,30 +1,30 @@
 # curly-memory
 
-**Sistem Manajemen Pembelajaran (LMS)** berbasis **Laravel 12 + Inertia.js + React** — mendukung tiga peran (admin, guru/guide, siswa) dengan kelas online, konten pembelajaran, kuis, pencapaian/gamifikasi, dan notifikasi.
+A **Learning Management System (LMS)** built on **Laravel 12 + Inertia.js + React**, supporting three roles (admin, teacher/guide, student) with online classrooms, learning content, quizzes, achievements/gamification, and notifications.
 
-## Fitur
+## Features
 
-- **Multi-role**: admin, teacher (guide), student — dengan middleware `role:`
-- **Classroom**: admin membuat kelas, guru ditugaskan, siswa bergabung via kode undangan
-- **Konten pembelajaran**: guru membuat konten, siswa menandai selesai
-- **Kuis**: siswa mengerjakan kuis, rekap nilai diekspor ke Excel (`maatwebsite/excel`)
-- **Gamifikasi**: sistem achievement (QuizChallenger, PerfectScore, TopRanker, LegendaryLearner, dll.) via `app/Achievements/`
-- **Notifikasi**: event-driven (kelas baru, konten baru, kuis selesai, siswa bergabung, achievement unlocked) — direncanakan via Laravel Notification + shared props Inertia (lihat `PLAN.md`)
-- **Monitoring & admin**: DataTable kustom, monitoring aktivitas
+- **Multi-role**: admin, teacher (guide), student, enforced with `role:` middleware
+- **Classrooms**: admin creates classes, teachers are assigned, students join via invite codes
+- **Learning content**: teachers publish content, students mark it completed
+- **Quizzes**: students take quizzes, teachers export grade recaps to Excel (`maatwebsite/excel`)
+- **Gamification**: achievement system (QuizChallenger, PerfectScore, TopRanker, LegendaryLearner, and more) in `app/Achievements/`
+- **Notifications**: event driven (new class, new content, quiz completed, student joined, achievement unlocked), planned via Laravel Notifications and Inertia shared props (see `PLAN.md`)
+- **Monitoring and admin**: custom DataTables and activity monitoring
 
-## Teknologi
+## Tech Stack
 
-| Komponen | Teknologi |
+| Component | Technology |
 |---|---|
 | Backend | Laravel 12, PHP ^8.2 |
 | Frontend | Inertia.js 2 + React |
 | Auth | Laravel Sanctum |
-| Data | SQLite (default) / MySQL, Redis opsional |
+| Data | SQLite (default) / MySQL, optional Redis |
 | Excel | maatwebsite/excel |
 | Routing | tightenco/ziggy |
 | Testing | Pest 3 |
 
-## Instalasi
+## Installation
 
 ```bash
 composer install
@@ -33,7 +33,7 @@ cp .env.example .env
 php artisan key:generate
 ```
 
-Konfigurasi database di `.env` (default SQLite, MySQL opsional), lalu:
+Configure the database in `.env` (SQLite by default, MySQL optional), then:
 
 ```bash
 php artisan migrate
@@ -44,23 +44,23 @@ php artisan serve
 ## Testing
 
 ```bash
-php artisan test       # / vendor/bin/pest
+php artisan test       # or: vendor/bin/pest
 ```
 
-## Struktur Proyek (ringkas)
+## Project Structure (summary)
 
 ```
 ├── app/
-│   ├── Achievements/        # Gamifikasi achievement
-│   ├── Enums/               # RoleEnum, dll.
+│   ├── Achievements/        # Gamification achievements
+│   ├── Enums/               # RoleEnum, etc.
 │   ├── Events/              # AchievementUnlocked, ContentCompleted
 │   ├── Exports/             # RekapNilaiExport
 │   └── Http/Controllers/    # Admin/, Teacher/, Student/
 ├── routes/web.php
-├── PLAN.md                  # Rencana implementasi sistem notifikasi
+├── PLAN.md                  # Notification system implementation plan
 └── composer.json
 ```
 
-## Lisensi
+## License
 
-MIT (sesuai `composer.json`).
+MIT (per `composer.json`).
