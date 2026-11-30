@@ -6,18 +6,10 @@ services:
     container_name: laravel_production_app
     restart: unless-stopped
     ports:
-      - '80:80'
-      - '443:443'
-      - '443:443/udp'
+      - '8092:8000'
     volumes:
-      - ./.env:/app/.env
-      - ./database/database.sqlite:/app/database/database.sqlite
-      - caddy_data:/data
+      - db_data:/app/database
 
 volumes:
-  app_storage:
-    driver: local
-  app_database:
-    driver: local
-  caddy_data:
+  db_data:
     driver: local
