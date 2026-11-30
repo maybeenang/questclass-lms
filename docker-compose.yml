@@ -8,6 +8,7 @@ services:
     ports:
       - '8092:8000'
     volumes:
+      - ./.env:/app/.env
       - db_data:/app/database
 
 volumes:
