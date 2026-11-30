@@ -6,11 +6,26 @@ services:
     container_name: laravel_production_app
     restart: unless-stopped
     ports:
-      - '8092:8000'
+      - "8092:8000"
+    environment:
+      - DB_CONNECTION=pgsql
+      - DB_HOST=apps-postgres
+      - DB_PORT=5432
+      - DB_DATABASE=lms_classroom_platform
+      - DB_USERNAME=lms_classroom
+      - DB_PASSWORD=lms_classroom
+      - REDIS_HOST=apps-redis
+      - REDIS_PORT=6379
     volumes:
       - ./.env:/app/.env
       - db_data:/app/database
+    networks:
+      - apps_default
 
 volumes:
   db_data:
     driver: local
+
+networks:
+  apps_default:
+    external: true

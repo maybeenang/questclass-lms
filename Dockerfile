@@ -31,7 +31,8 @@ RUN apk add --no-cache \
     libjpeg-turbo-dev \
     freetype-dev \
     sqlite-dev \
-    && docker-php-ext-install -j$(nproc) zip pdo_sqlite gd \
+    postgresql-dev \
+    && docker-php-ext-install -j$(nproc) zip pdo_sqlite pdo_pgsql gd \
     && docker-php-ext-configure gd --with-freetype --with-jpeg \
     && docker-php-ext-install -j$(nproc) gd
 
