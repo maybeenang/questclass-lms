@@ -1,0 +1,11 @@
+import{j as e,L as d}from"./app-BPZ_th_W.js";import{c as a}from"./createLucideIcon-5JpPF6kl.js";import{C as r}from"./chevron-left-CUfwSK5X.js";import{C as l}from"./chevron-right-DGBjva6L.js";/**
+ * @license lucide-react v0.475.0 - ISC
+ *
+ * This source code is licensed under the ISC license.
+ * See the LICENSE file in the root directory of this source tree.
+ */const h=[["path",{d:"m11 17-5-5 5-5",key:"13zhaf"}],["path",{d:"m18 17-5-5 5-5",key:"h8a8et"}]],n=a("ChevronsLeft",h);/**
+ * @license lucide-react v0.475.0 - ISC
+ *
+ * This source code is licensed under the ISC license.
+ * See the LICENSE file in the root directory of this source tree.
+ */const x=[["path",{d:"m6 17 5-5-5-5",key:"xnjwq"}],["path",{d:"m13 17 5-5-5-5",key:"17xmmf"}]],f=a("ChevronsRight",x),o=({href:s,srText:t,icon:i,hiddenOnMd:c})=>e.jsxs(d,{preserveScroll:!0,preserveState:!0,href:s||"#",className:`inline-flex h-8 w-8 items-center justify-center rounded-md border border-gray-200 bg-background p-0 text-sm font-medium whitespace-nowrap shadow-sm hover:bg-gray-50 focus-visible:outline-none disabled:pointer-events-none disabled:opacity-50 ${c?"hidden md:inline-flex":""}`,children:[e.jsx("span",{className:"sr-only",children:t}),e.jsx(i,{className:"h-4 w-4"})]});function u({links:s,meta:t}){return e.jsxs("div",{className:"flex items-center justify-between",children:[e.jsx("div",{className:"hidden md:block",children:e.jsxs("p",{className:"text-nile-blue text-xs",children:["Showing ",e.jsx("span",{className:"font-bold",children:t.from||0})," to"," ",e.jsx("span",{className:"font-bold",children:t.to||0})," of"," ",e.jsx("span",{className:"font-bold",children:t.total})," entries"]})}),e.jsxs("div",{className:"block space-x-1 md:hidden",children:[e.jsx(o,{href:s.first,srText:"Go to first page",icon:n}),e.jsx(o,{href:s.prev,srText:"Go to previous page",icon:r})]}),e.jsxs("div",{className:"text-xs font-bold text-gray-900",children:[t.current_page," / ",t.last_page]}),e.jsxs("div",{className:"flex items-center space-x-2",children:[e.jsx(o,{href:s.first,srText:"Go to first page",icon:n,hiddenOnMd:!0}),e.jsx(o,{href:s.prev,srText:"Go to previous page",icon:r,hiddenOnMd:!0}),e.jsx(o,{href:s.next,srText:"Go to next page",icon:l}),e.jsx(o,{href:s.last,srText:"Go to last page",icon:f})]})]})}export{u as T};

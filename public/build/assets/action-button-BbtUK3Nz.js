@@ -1,0 +1,6 @@
+import{R as h,j as t}from"./app-BPZ_th_W.js";import{c as f}from"./utils-CBfrqCZ4.js";import{S as u}from"./index-BNtIZnNu.js";import{b as x}from"./button-B7ZK9fN2.js";import{c as v}from"./createLucideIcon-5JpPF6kl.js";import{P as j}from"./pencil-BQc4FFYe.js";import{P as y}from"./plus-S5k9N7lw.js";/**
+ * @license lucide-react v0.475.0 - ISC
+ *
+ * This source code is licensed under the ISC license.
+ * See the LICENSE file in the root directory of this source tree.
+ */const b=[["path",{d:"M3 6h18",key:"d0wm0j"}],["path",{d:"M19 6v14c0 1-1 2-2 2H7c-1 0-2-1-2-2V6",key:"4alrt4"}],["path",{d:"M8 6V4c0-1 1-2 2-2h4c1 0 2 1 2 2v2",key:"v07s0e"}]],w=v("Trash",b),N={create:"default",edit:"outline",delete:"destructive"},P={create:t.jsx(y,{className:"size-3"}),edit:t.jsx(j,{className:"size-3"}),delete:t.jsx(w,{className:"size-3"})},R=h.forwardRef(({action:e,icon:o,variant:a,size:r="sm",className:s,children:c,asChild:i=!1,...n},m)=>{const d=i?u:"button",l=a??N[e],p=o??P[e];return t.jsxs(d,{ref:m,className:f(x({variant:l,size:r,className:s}),"text-xs",e==="edit"&&"bg-yellow-500 text-white hover:bg-secondary/80 hover:text-white",s),...n,children:[p,c]})});R.displayName="ActionButton";export{R as A};
