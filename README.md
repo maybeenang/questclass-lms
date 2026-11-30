@@ -1,4 +1,4 @@
-# curly-memory
+# QuestClass LMS
 
 A **Learning Management System (LMS)** built on **Laravel 12 + Inertia.js + React**, supporting three roles (admin, teacher/guide, student) with online classrooms, learning content, quizzes, achievements/gamification, and notifications.
 
