@@ -1,9 +1,5 @@
-{
-	order php_server before file_server
-}
-
-dev.elearningsmpsdb.site {
-	root /app/public
+:8000 {
+	root * /app/public
 	encode zstd gzip
 	php_server
 }

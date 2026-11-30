@@ -54,6 +54,12 @@ RUN ls -la
 RUN php artisan storage:link
 
 
+
+RUN mkdir -p storage/framework/{cache/data,sessions,views} storage/logs bootstrap/cache database \
+    && touch database/database.sqlite \
+    && chown -R www-data:www-data storage bootstrap/cache database \
+    && chmod -R 775 storage bootstrap/cache database
+
 # Expose port yang digunakan oleh Caddy (FrankenPHP)
 EXPOSE 80 443 443/udp
 
