@@ -1,5 +1,7 @@
-import logo from '../assets/logo.png';
+import { GraduationCap, type LucideProps } from 'lucide-react';
 
-export default function AppLogoIcon(props) {
-    return <img src={logo} alt="Logo" className="h-8 w-auto" {...props} />;
+export default function AppLogoIcon(props: LucideProps) {
+    return (
+        <GraduationCap aria-label="School logo placeholder" role="img" {...props} />
+    );
 }

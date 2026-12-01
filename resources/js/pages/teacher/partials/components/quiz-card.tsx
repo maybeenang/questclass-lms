@@ -44,7 +44,7 @@ const QuizCard = ({
             )}
         >
             {/* Card Header */}
-            <div className="relative h-32 bg-secondary/30 text-secondary">
+            <div className="relative h-32 bg-secondary/30 text-primary">
                 <div className="flex h-full w-full flex-col items-center justify-center gap-2">
                     <ClipboardList className="h-12 w-12 opacity-70" />
                     <span className="text-sm text-amber-600">
@@ -143,7 +143,7 @@ const QuizCard = ({
                         <Button
                             variant="outline"
                             size="sm"
-                            className="w-full bg-secondary text-xs text-white hover:bg-secondary/80"
+                            className="w-full bg-secondary text-xs text-secondary-foreground hover:bg-secondary/80"
                         >
                             <Pencil className="h-4 w-4" />
                             Edit

@@ -8,30 +8,30 @@ import {
 } from 'lucide-react';
 
 export const pastelColors = [
-    'bg-blue-500',
-    'bg-green-500',
-    'bg-purple-500',
-    'bg-indigo-500',
-    'bg-pink-500',
-    'bg-teal-500',
+    'bg-violet-900',
+    'bg-indigo-900',
+    'bg-fuchsia-900',
+    'bg-slate-800',
+    'bg-rose-900',
+    'bg-stone-800',
 ];
 
 export const textColors = [
-    'text-blue-500',
-    'text-green-500',
-    'text-purple-500',
-    'text-indigo-500',
-    'text-pink-500',
-    'text-teal-500',
+    'text-violet-800',
+    'text-indigo-800',
+    'text-fuchsia-800',
+    'text-slate-800',
+    'text-rose-800',
+    'text-stone-800',
 ];
 
 export const opcityColors = [
-    'bg-blue-500/50',
-    'bg-green-500/50',
-    'bg-purple-500/50',
-    'bg-indigo-500/50',
-    'bg-pink-500/50',
-    'bg-teal-500/50',
+    'bg-violet-900/50',
+    'bg-indigo-900/50',
+    'bg-fuchsia-900/50',
+    'bg-slate-800/50',
+    'bg-rose-900/50',
+    'bg-stone-800/50',
 ];
 
 export const cardIcons = [

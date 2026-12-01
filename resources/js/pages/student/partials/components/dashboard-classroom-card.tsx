@@ -12,7 +12,7 @@ const DashboardClassroomCard: React.FC<DashboardClassroomCardProps> = ({
 }) => {
     return (
         <Link
-            className="flex flex-row gap-4 rounded-lg border bg-white p-4"
+            className="flex flex-row gap-4 rounded-lg border bg-card p-4 text-card-foreground"
             href={route('student.classrooms.show', classroom.id)}
         >
             <div className="h-16 w-16 rounded bg-secondary/30">
@@ -24,7 +24,7 @@ const DashboardClassroomCard: React.FC<DashboardClassroomCardProps> = ({
                             className="h-full w-full rounded object-cover"
                         />
                     ) : (
-                        <span className="text-2xl font-bold text-secondary">
+                        <span className="text-2xl font-bold text-primary">
                             {classroom.name.charAt(0).toUpperCase()}
                         </span>
                     )}
@@ -32,12 +32,12 @@ const DashboardClassroomCard: React.FC<DashboardClassroomCardProps> = ({
             </div>
             <div className="flex-1 space-y-1">
                 <h3 className="text-md font-semibold">{classroom.fullName}</h3>
-                <p className="text-sm text-gray-500">
+                <p className="text-sm text-muted-foreground">
                     {classroom.contents?.length || 0} Lessons
                 </p>
                 <div className="flex items-center justify-between">
-                    <span className="text-xs text-gray-400">Progress</span>
-                    <span className="text-xs font-semibold text-gray-600">
+                    <span className="text-xs text-muted-foreground">Progress</span>
+                    <span className="text-xs font-semibold text-muted-foreground">
                         {classroom.progress || 0}% Complete
                     </span>
                 </div>

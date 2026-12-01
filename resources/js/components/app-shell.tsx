@@ -12,7 +12,7 @@ export function AppShell({ children, variant = 'header' }: AppShellProps) {
 
     if (variant === 'header') {
         return (
-            <div className="flex min-h-screen w-full flex-col bg-[url('/resources/pattern.png')]">
+            <div className="flex min-h-screen w-full flex-col bg-background">
                 {children}
             </div>
         );

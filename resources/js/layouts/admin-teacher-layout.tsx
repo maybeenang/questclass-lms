@@ -42,7 +42,7 @@ const AdminTeacherLayout: React.FC<AdminTeacherLayoutProps> = ({
     return (
         <SidebarProvider>
             <SidebarAdminTeacherLayout />
-            <SidebarInset className="bg-[url('/resources/pattern.png')]">
+            <SidebarInset className="bg-background">
                 <AdminTeacherLayoutHeader breadcrumbs={breadcrumbs} />
                 <main
                     className={cn(

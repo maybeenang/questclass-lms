@@ -18,14 +18,14 @@ const AchievementCard = ({
         <div
             className={cn(
                 'relative flex aspect-square flex-col items-center justify-center rounded-lg p-6 text-center transition-all duration-300',
-                locked ? 'bg-black/10 text-slate-400' : 'bg-white shadow-md',
+                locked ? 'bg-muted text-muted-foreground' : 'bg-card text-card-foreground shadow-md',
             )}
         >
             {/* Ikon Kunci atau Ceklis */}
             {locked ? (
-                <Lock className="absolute z-10 h-12 w-12 text-white" />
+                <Lock className="absolute z-10 h-12 w-12 text-muted-foreground" />
             ) : (
-                <CheckCircle2 className="absolute top-3 right-3 h-6 w-6 fill-white text-green-500" />
+                <CheckCircle2 className="absolute top-3 right-3 h-6 w-6 fill-card text-green-600" />
             )}
 
             {/* Gambar Lencana */}
@@ -39,7 +39,7 @@ const AchievementCard = ({
             />
 
             {/* Teks Konten */}
-            <h3 className={cn('text-lg font-bold', !locked && 'text-slate-800')}>
+            <h3 className={cn('text-lg font-bold', !locked && 'text-card-foreground')}>
                 {name}
             </h3>
             {showDetails && (

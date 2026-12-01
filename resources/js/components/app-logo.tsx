@@ -3,7 +3,7 @@ import AppLogoIcon from './app-logo-icon';
 export default function AppLogo() {
     return (
         <>
-            <div className="flex aspect-square items-center justify-center rounded-md text-sidebar-primary-foreground">
+            <div className="flex aspect-square items-center justify-center rounded-md text-primary">
                 <AppLogoIcon className="size-10" />
             </div>
             <div className="ml-1 grid flex-1 text-left text-sm">
@@ -11,7 +11,7 @@ export default function AppLogo() {
                     E-Learning
                 </span>
                 <span className="text-xs text-muted-foreground">
-                    Sekolah Darma Bangsa
+                    QuestClass Academy
                 </span>
             </div>
         </>

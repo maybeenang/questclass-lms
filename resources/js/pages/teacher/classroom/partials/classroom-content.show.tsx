@@ -24,7 +24,7 @@ const ContentCard = ({
             })}
         >
             {/* Card Header */}
-            <div className="relative h-32 bg-secondary/30 text-secondary">
+            <div className="relative h-32 bg-secondary/30 text-primary">
                 <div className="flex h-full w-full items-center justify-center">
                     <FileText className="h-12 w-12 opacity-70" />
                 </div>

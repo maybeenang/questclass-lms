@@ -148,7 +148,7 @@ export function AppHeader({ breadcrumbs = [] }: AppHeaderProps) {
                     <div className="ml-auto flex items-center space-x-2">
                         <NotificationPopover />
                         <div>
-                            <section className="flex items-center rounded-full bg-secondary px-2 py-1.5 text-xs text-white">
+                            <section className="flex items-center rounded-full bg-secondary px-2 py-1.5 text-xs text-secondary-foreground">
                                 <Star className="mr-1 inline h-4 w-4" />
                                 {page.props.auth.user.total_points} Points
                             </section>

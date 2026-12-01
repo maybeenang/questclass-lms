@@ -70,7 +70,7 @@ const DashboardStudent = () => {
 
                 <div className="grid grid-cols-1 gap-6 lg:grid-cols-3">
                     {/* current courses */}
-                    <div className="mb-6 h-fit space-y-4 rounded-lg bg-white p-6 shadow-sm lg:col-span-2">
+                    <div className="mb-6 h-fit space-y-4 rounded-lg bg-card p-6 text-card-foreground shadow-md lg:col-span-2">
                         <HeadingSmall title="Current Courses" />
                         <section className="space-y-2">
                             {classrooms.data.length > 0 ? (
@@ -90,7 +90,7 @@ const DashboardStudent = () => {
 
                     {/* upcoming deadline */}
                     <div className="lg:col-span-1">
-                        <div className="mb-6 space-y-4 rounded-lg bg-white p-6 shadow-sm">
+                        <div className="mb-6 space-y-4 rounded-lg bg-card p-6 text-card-foreground shadow-md">
                             <HeadingSmall title="Upcoming Deadlines" />
                             <div className="space-y-2">
                                 {upcomingContents.data.length > 0 ? (
@@ -108,7 +108,7 @@ const DashboardStudent = () => {
                             </div>
                         </div>
 
-                        <div className="mb-6 space-y-4 rounded-lg bg-white p-6 shadow-sm">
+                        <div className="mb-6 space-y-4 rounded-lg bg-card p-6 text-card-foreground shadow-md">
                             <HeadingSmall title="Achievements Badges" />
                             <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-2">
                                 {achievements.data.length > 0 ? (
