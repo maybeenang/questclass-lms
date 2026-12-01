@@ -67,7 +67,7 @@ const StudentMaterialCard = ({ content }: { content: TContent }) => {
                         'self-end',
                         isLocked
                             ? 'cursor-not-allowed bg-slate-200 text-slate-500'
-                            : 'bg-secondary text-white',
+                            : 'bg-secondary text-secondary-foreground',
                     )}
                     variant={'secondary'}
                     disabled={isLocked}

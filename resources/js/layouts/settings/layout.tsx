@@ -5,7 +5,7 @@ import { type PropsWithChildren } from 'react';
 
 export default function SettingsLayout({ children }: PropsWithChildren) {
     return (
-        <div className="flex min-h-screen flex-col gap-6 bg-[url('/resources/pattern.png')]">
+        <div className="flex min-h-screen flex-col gap-6 bg-background">
             <header className="w-full border-b border-primary bg-sidebar py-4">
                 <div className="mx-auto flex flex-row items-center justify-between md:max-w-4xl">
                     <Heading

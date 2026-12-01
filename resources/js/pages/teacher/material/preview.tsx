@@ -66,7 +66,7 @@ const MaterialPreview = ({ material }: MaterialPreviewProps) => {
                             <BookOpen className={cn('h-16 w-16', 'text-blue-600')} />
                             <span className="font-semibold">Learning Material</span>
                         </div>
-                        <span className="absolute top-3 right-3 inline-flex items-center gap-1 rounded-full bg-secondary px-2 py-1 font-semibold text-white">
+                        <span className="absolute top-3 right-3 inline-flex items-center gap-1 rounded-full bg-secondary px-2 py-1 font-semibold text-secondary-foreground">
                             <Star className="h-4 w-4" />
                             {materialData.points} Points
                         </span>

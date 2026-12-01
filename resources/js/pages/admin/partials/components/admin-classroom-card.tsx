@@ -35,7 +35,7 @@ const AdminClassroomCard = ({
     return (
         <div
             className={cn(
-                'flex flex-col overflow-hidden rounded-xl bg-white shadow-lg',
+                'flex flex-col overflow-hidden rounded-lg bg-card text-card-foreground shadow-md',
                 className,
             )}
         >
@@ -67,13 +67,15 @@ const AdminClassroomCard = ({
             {/* Card Content */}
             <div className="flex flex-grow flex-col p-4">
                 <h3 className="truncate text-lg font-bold">{classroom.fullName}</h3>
-                <p className="text-sm text-gray-500">
+                <p className="text-sm text-muted-foreground">
                     {classroom.description || 'No description available.'}
                 </p>
 
                 <p className="mt-1 mb-2 text-sm">
                     <span className="font-semibold">Code:</span>{' '}
-                    <span className="text-sm text-gray-600">{classroom.code}</span>
+                    <span className="text-sm text-muted-foreground">
+                        {classroom.code}
+                    </span>
                 </p>
 
                 <div className="mb-4 flex items-center gap-2">
@@ -85,12 +87,12 @@ const AdminClassroomCard = ({
                         <p className="text-sm font-semibold">
                             {classroom.teacher.name}
                         </p>
-                        <p className="text-xs text-gray-500">Teacher</p>
+                        <p className="text-xs text-muted-foreground">Teacher</p>
                     </div>
                 </div>
 
                 {/* Stats Section */}
-                <div className="my-2 grid grid-cols-3 gap-2 text-center text-sm text-gray-600">
+                <div className="my-2 grid grid-cols-3 gap-2 text-center text-sm text-muted-foreground">
                     <div>
                         <p className="font-bold">{studentCount}</p>
                         <p>Students</p>
@@ -123,17 +125,14 @@ const AdminClassroomCard = ({
                         href={route(routeName + '.edit', classroom.id)}
                         className="w-full"
                     >
-                        <Button
-                            variant="outline"
-                            size="sm"
-                            className="w-full bg-secondary text-white hover:bg-secondary/80"
-                        >
+                        <Button variant="outline" size="sm" className="w-full">
                             <Pencil className="mr-1 h-4 w-4" />
                             Edit
                         </Button>
                     </Link>
                     <Button
-                        variant="destructive"
+                        variant="outline"
+                        className="text-red-700 hover:bg-red-50 hover:text-red-800 dark:text-red-400"
                         size="sm"
                         onClick={() => {
                             router.delete(

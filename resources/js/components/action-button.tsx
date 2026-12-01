@@ -21,7 +21,7 @@ const mapVariant: Record<
 > = {
     create: 'default',
     edit: 'outline',
-    delete: 'destructive',
+    delete: 'outline',
 };
 
 const mapIcon: Record<ActionType, React.ReactNode> = {
@@ -55,7 +55,9 @@ export const ActionButton = React.forwardRef<HTMLButtonElement, ActionButtonProp
                     buttonVariants({ variant: v, size, className }),
                     'text-xs',
                     action === 'edit' &&
-                        'bg-yellow-500 text-white hover:bg-secondary/80 hover:text-white',
+                        'bg-white text-foreground hover:bg-muted dark:bg-background dark:text-foreground',
+                    action === 'delete' &&
+                        'bg-white text-red-700 hover:bg-red-50 hover:text-red-800 dark:bg-background dark:text-red-400 dark:hover:bg-red-950',
                     className,
                 )}
                 {...props}

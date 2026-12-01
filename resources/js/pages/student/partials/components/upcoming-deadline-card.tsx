@@ -15,7 +15,7 @@ const UpcomingDeadlineCard = ({ content }: UpcomingDeadlineCardProps) => {
         >
             <div className="h-12 w-12 rounded bg-secondary/30">
                 <div className="flex h-full w-full items-center justify-center">
-                    <Calendar className="h-6 w-6 text-secondary" />
+                    <Calendar className="h-6 w-6 text-primary" />
                 </div>
             </div>
             <div className="flex-1">

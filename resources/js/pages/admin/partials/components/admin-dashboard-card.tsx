@@ -15,19 +15,19 @@ const AdminDashboardCard: React.FC<AdminDashboardCardProps> = ({
     icon,
 }) => {
     return (
-        <Card className="shadow-none">
+        <Card className="shadow-sm">
             <CardContent className="flex items-center">
                 <div className="mr-4">
                     <div className="bg-secondary rounded-lg p-3">
                         {icon && (
-                            <Icon iconNode={icon} className="h-6 w-6 text-white" />
+                            <Icon iconNode={icon} className="h-6 w-6 text-secondary-foreground" />
                         )}
                     </div>
                 </div>
 
                 <div>
-                    <p className="text-sm text-gray-600">{title}</p>
-                    <p className="text-2xl font-bold text-gray-800">{value}</p>
+                    <p className="text-sm text-muted-foreground">{title}</p>
+                    <p className="text-2xl font-bold text-foreground">{value}</p>
                 </div>
             </CardContent>
         </Card>

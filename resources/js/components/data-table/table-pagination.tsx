@@ -46,7 +46,7 @@ export default function TablePagination({ links, meta }: TablePaginationProps) {
     return (
         <div className="flex items-center justify-between">
             <div className="hidden md:block">
-                <p className="text-nile-blue text-xs">
+                <p className="text-muted-foreground text-xs">
                     Showing <span className="font-bold">{meta.from || 0}</span> to{' '}
                     <span className="font-bold">{meta.to || 0}</span> of{' '}
                     <span className="font-bold">{meta.total}</span> entries
@@ -66,7 +66,7 @@ export default function TablePagination({ links, meta }: TablePaginationProps) {
                 />
             </div>
 
-            <div className="text-xs font-bold text-gray-900">
+            <div className="text-xs font-medium text-foreground">
                 {meta.current_page} / {meta.last_page}
             </div>
 

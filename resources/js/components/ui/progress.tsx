@@ -13,8 +13,8 @@ interface ProgressProps extends React.ComponentProps<typeof ProgressPrimitive.Ro
 function Progress({
   className,
   value,
-    color = "bg-secondary",
-    bgColor = "bg-secondary/20",
+    color = "bg-primary",
+    bgColor = "bg-muted",
   ...props
 }: ProgressProps) {
   return (
